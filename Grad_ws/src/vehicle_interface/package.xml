@@ -5,7 +5,7 @@
   <version>0.0.0</version>
   <description>TODO: Package description</description>
   <maintainer email="kraafat.m51@gmail.com">karim</maintainer>
-  <maintainer email="Morad.S.Singer@gmail.com">Morad Sayed</maintainer>
+  <maintainer email="Morad.S.Singer@gmail.com">Morad Singer</maintainer>
   <license>BSD-3-Clause</license>
 
   <depend>custom_ros2_interfaces</depend>

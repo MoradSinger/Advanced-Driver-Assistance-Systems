@@ -71,7 +71,7 @@ ADAS
 1. Clone the Repository:
 
     ```bash
-    git clone git@github.com:MoradSayed/Advanced-Driver-Assistance-Systems.git  
+    git clone git@github.com:MoradSinger/Advanced-Driver-Assistance-Systems.git  
     cd Advanced-Driver-Assistance-Systems/
     ```
 

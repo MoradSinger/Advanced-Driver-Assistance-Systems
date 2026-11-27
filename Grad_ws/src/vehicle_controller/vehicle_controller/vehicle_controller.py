@@ -3,7 +3,7 @@
 """
 BSD 3-Clause License
 
-Copyright (c) 2025, [Morad Sayed](https://github.com/MoradSayed)
+Copyright (c) 2025, [Morad Singer](https://github.com/MoradSinger)
 
 Redistribution and use in source and binary forms, with or without
 modification, are permitted provided that the following conditions are met:
@@ -49,7 +49,7 @@ class Controller(Node):
             rclpy.spin(self)
         except KeyboardInterrupt:
             with open(os.path.join(f"ACC_data_{datetime.now()}.json"), "w") as json_file:
-                json.dump(self.man.adas.data, json_file, default=str, indent=4)  
+                json.dump(self.man.adas.data, json_file, default=str, indent=4)
         finally:
             self.destroy_node()
             if rclpy.ok():
@@ -61,6 +61,6 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--kb', type=int, default=1)
     parsed_args, _ = parser.parse_known_args()
-    
+
     cont = Controller(bool(parsed_args.kb))
     cont.run()

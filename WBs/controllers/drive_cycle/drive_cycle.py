@@ -1,7 +1,7 @@
 #! /usr/bin/python3.10
 
 """
-Copyright (c) 2025, Morad Sayed. BSD 3-Clause License (see LICENSE file).
+Copyright (c) 2025, Morad Singer. BSD 3-Clause License (see LICENSE file).
 """
 
 import rclpy, os
@@ -42,7 +42,7 @@ class Cycle(Node):
         self.run()
 
     def get_target_speed(self):
-        
+
         if self.index < len(self.drive_cycle) and self.drive_cycle[self.index][0]-self.time_offset < self.driver.getTime():
             self.current_speed = self.drive_cycle[self.index][1]
             self.index+=1

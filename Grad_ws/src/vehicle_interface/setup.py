@@ -15,7 +15,7 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='karim, Morad Sayed',
+    maintainer='karim, Morad Singer',
     maintainer_email='kraafat.m51@gmail.com, Morad.S.Singer@gmail.com',
     description='TODO: Package description',
     license='BSD 3-Clause',

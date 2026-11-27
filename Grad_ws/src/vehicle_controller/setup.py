@@ -25,7 +25,7 @@ setup(
         'networkx',
         ],
     zip_safe=True,
-    maintainer='Morad Sayed',
+    maintainer='Morad Singer',
     maintainer_email='Morad.S.Singer@gmail.com',
     description='TODO: Package description',
     license='BSD 3-Clause',

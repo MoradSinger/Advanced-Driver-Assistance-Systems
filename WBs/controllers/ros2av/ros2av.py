@@ -1,7 +1,7 @@
 #! /usr/bin/python3.10
 
 """
-Copyright (c) 2025, Morad Sayed. BSD 3-Clause License (see LICENSE file).
+Copyright (c) 2025, Morad Singer. BSD 3-Clause License (see LICENSE file).
 """
 
 import math, numpy as np, rclpy
@@ -34,7 +34,7 @@ class Manager(Node):
 
         self.speedlim = speed_range
         self.steerlim = steering_range
-        
+
         self.driver = Driver()
         self.controller = VeController(TIME_STEP, speed_range, steering_range, self.driver)
         self.sensors = Devices_DC()
